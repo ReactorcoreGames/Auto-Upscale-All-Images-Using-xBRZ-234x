@@ -1,9 +1,13 @@
 # Auto Upscale All Images Using xBRZ 234x
 
+<img width="630" height="500" alt="!info0 Auto Upscale xBRZ itch" src="https://github.com/user-attachments/assets/34fdbe65-5ce8-49f9-8797-4346b98231f0" />
+
 ## About
 This tool allows you to easily upscale all your PNG, JPG and GIF images en masse, such as pixel art or AI-generated art, using the amazing, best-in-class, hyperfast non-AI xBRZ algorithm crafted by the author [Zenju](https://sourceforge.net/u/zenju/profile/).
 
 Unlike the original program which could only do one image at a time, the new .bat script by [me](https://reactorcore.itch.io/) allows you to mass upscale ALL your images in bulk without needing to fumble with unintuitive commandline nonsense!
+
+<img width="772" height="517" alt="!info1 xBRZ How To Use" src="https://github.com/user-attachments/assets/eb810ad5-c266-4cab-924e-adfac0cd4e00" />
 
 This is NOT a creative AI upscale type of thing, but it IS better than a typical simple upscale like Lanczos, Mitchell, Bilinear, etc.!
 
@@ -15,6 +19,7 @@ You can use the .exe to test out individual images too.
 
 If you have other image formats than PNG, GIF or JPG, then [get XnConvert](https://www.xnview.com/en/xnconvert/) to bulk convert them all into PNG first before using this batch upscaler.
 
+<img width="1000" height="928" alt="!info3 xBRZ comparison vs original" src="https://github.com/user-attachments/assets/746bcedd-38b1-4ded-8f36-6d89a4783fd4" />
 
 ## Detailed Usage Guide
 
